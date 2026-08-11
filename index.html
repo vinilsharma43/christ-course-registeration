@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Course Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <img src="https://christuniversity.in/images/christ-emblem.png" alt="CHRIST University Logo"
+                class="christ-logo">
+
+            <div>
+                <h1>CHRIST (Deemed to be University)</h1>
+                <p>University Course Registration Portal</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h2>Course Registration</h2>
+            <p>Check your eligibility and register for your selected course.</p>
+        </section>
+
+        <section class="registration-card">
+
+            <h2>Student Registration</h2>
+
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId" placeholder="Enter your student ID">
+            </div>
+
+            <div class="form-group">
+                <label for="course">Select Course</label>
+                <select id="course">
+                    <option value="">-- Select a Course --</option>
+                    <option value="BCA101">BCA101 - Programming with C</option>
+                    <option value="BCA102">BCA102 - Database Management Systems</option>
+                    <option value="BCA103">BCA103 - Web Technologies</option>
+                    <option value="BCA104">BCA104 - Artificial Intelligence</option>
+                </select>
+            </div>
+
+            <h3>Registration Eligibility</h3>
+
+            <div class="conditions">
+
+                <label class="condition">
+                    <input type="checkbox" id="feesPaid">
+                    <span>
+                        <strong>Fees Paid</strong>
+                        <small>Student has paid the required university fees.</small>
+                    </span>
+                </label>
+
+                <label class="condition">
+                    <input type="checkbox" id="prerequisite">
+                    <span>
+                        <strong>Prerequisite Completed</strong>
+                        <small>Required prerequisite course has been completed.</small>
+                    </span>
+                </label>
+
+                <label class="condition">
+                    <input type="checkbox" id="seatsAvailable">
+                    <span>
+                        <strong>Seats Available</strong>
+                        <small>Seats are currently available in the selected course.</small>
+                    </span>
+                </label>
+
+                <label class="condition">
+                    <input type="checkbox" id="noClash">
+                    <span>
+                        <strong>No Timetable Clash</strong>
+                        <small>The selected course does not clash with another class.</small>
+                    </span>
+                </label>
+
+            </div>
+
+            <button onclick="checkRegistration()">Check Registration</button>
+
+            <div id="result" class="result hidden"></div>
+
+        </section>
+
+        <section class="logic-section">
+
+            <h2>Registration Rules</h2>
+
+            <div class="rules">
+
+                <div class="rule">
+                    <span>01</span>
+                    <div>
+                        <h3>Fees Paid</h3>
+                        <p>Required university fees must be paid.</p>
+                    </div>
+                </div>
+
+                <div class="rule">
+                    <span>02</span>
+                    <div>
+                        <h3>Prerequisite Completed</h3>
+                        <p>All required prerequisite courses must be completed.</p>
+                    </div>
+                </div>
+
+                <div class="rule">
+                    <span>03</span>
+                    <div>
+                        <h3>Seats Available</h3>
+                        <p>The selected course must have available seats.</p>
+                    </div>
+                </div>
+
+                <div class="rule">
+                    <span>04</span>
+                    <div>
+                        <h3>No Timetable Clash</h3>
+                        <p>The course timetable must not conflict with another class.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="logic-box">
+                <strong>Registration succeeds only when:</strong>
+                <br><br>
+                Fees Paid AND Prerequisite Completed AND Seats Available AND No Timetable Clash
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CHRIST (Deemed to be University) | Course Registration Portal</p>
+        <p>CIA I - Practical Based Assignment</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
